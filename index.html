@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You, Nicole 💕</title>
+    <meta name="description" content="A heartfelt message from the bottom of my heart to Nicole">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Dancing+Script:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Particle Stars -->
+    <div class="stars-container" id="starsContainer"></div>
+
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="musicToggle" title="Toggle Music">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" id="scrollIndicator">
+        <span>Scroll Down</span>
+        <div class="scroll-arrow"></div>
+    </div>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="heart-pulse">💕</div>
+            <h1 class="hero-title">
+                <span class="title-line line-1">This Is For You</span>
+                <span class="title-line line-2">Nicole</span>
+                <span class="title-line line-3">My Love</span>
+            </h1>
+            <p class="hero-subtitle">A letter from the deepest part of my heart to the most beautiful soul I know</p>
+            <div class="hero-divider">
+                <span>♥</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PHOTO GALLERY SECTION ==================== -->
+    <section class="section gallery" id="gallery">
+        <div class="section-bg-pattern"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">📸</span>
+                <h2 class="section-title">My Beautiful Nicole</h2>
+                <div class="title-underline pink"></div>
+                <p class="gallery-subtitle">Every picture of you reminds me why I fell in love</p>
+            </div>
+
+            <div class="photo-grid" id="photoGrid">
+                <div class="photo-card fade-in" style="--delay: 0.1s">
+                    <div class="photo-frame">
+                        <img src="photos/photo1.jpg.jpeg" alt="Nicole"
+                            onerror="this.closest('.photo-card').style.display='none'">
+                    </div>
+                    <p class="photo-caption">Beautiful ❤️</p>
+                </div>
+                <div class="photo-card fade-in" style="--delay: 0.2s">
+                    <div class="photo-frame">
+                        <img src="photos/photo2.jpg.jpeg" alt="Nicole"
+                            onerror="this.closest('.photo-card').style.display='none'">
+                    </div>
+                    <p class="photo-caption">My everything 💕</p>
+                </div>
+                <div class="photo-card fade-in" style="--delay: 0.3s">
+                    <div class="photo-frame">
+                        <img src="photos/photo3.jpg.jpeg" alt="Nicole"
+                            onerror="this.closest('.photo-card').style.display='none'">
+                    </div>
+                    <p class="photo-caption">Gorgeous 🌹</p>
+                </div>
+                <div class="photo-card fade-in" style="--delay: 0.4s">
+                    <div class="photo-frame">
+                        <img src="photos/photo4.jpg.jpeg" alt="Nicole"
+                            onerror="this.closest('.photo-card').style.display='none'">
+                    </div>
+                    <p class="photo-caption">My heart 💖</p>
+                </div>
+                <div class="photo-card fade-in" style="--delay: 0.5s">
+                    <div class="photo-frame">
+                        <img src="photos/photo5.jpg.jpeg" alt="Nicole"
+                            onerror="this.closest('.photo-card').style.display='none'">
+                    </div>
+                    <p class="photo-caption">Stunning ✨</p>
+                </div>
+                <div class="photo-card fade-in" style="--delay: 0.6s">
+                    <div class="photo-frame">
+                        <img src="photos/photo6.jpg.jpeg" alt="Nicole"
+                            onerror="this.closest('.photo-card').style.display='none'">
+                    </div>
+                    <p class="photo-caption">My queen 👑</p>
+                </div>
+                <div class="photo-card fade-in" style="--delay: 0.7s">
+                    <div class="photo-frame">
+                        <img src="photos/photo7.jpg.jpeg" alt="Nicole"
+                            onerror="this.closest('.photo-card').style.display='none'">
+                    </div>
+                    <p class="photo-caption">Perfect 💗</p>
+                </div>
+                <div class="photo-card fade-in" style="--delay: 0.8s">
+                    <div class="photo-frame">
+                        <img src="photos/photo8.jpg.jpeg" alt="Nicole"
+                            onerror="this.closest('.photo-card').style.display='none'">
+                    </div>
+                    <p class="photo-caption">My sunshine ☀️</p>
+                </div>
+                <div class="photo-card fade-in" style="--delay: 0.9s">
+                    <div class="photo-frame">
+                        <img src="photos/photo9.jpg.jpeg" alt="Nicole"
+                            onerror="this.closest('.photo-card').style.display='none'">
+                    </div>
+                    <p class="photo-caption">My world 🌍</p>
+                </div>
+            </div>
+
+            <!-- Lightbox Modal -->
+            <div class="lightbox" id="lightbox">
+                <button class="lightbox-close" id="lightboxClose">&times;</button>
+                <button class="lightbox-nav lightbox-prev" id="lightboxPrev">&#10094;</button>
+                <button class="lightbox-nav lightbox-next" id="lightboxNext">&#10095;</button>
+                <img class="lightbox-img" id="lightboxImg" src="" alt="Nicole">
+                <p class="lightbox-caption" id="lightboxCaption"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== APPRECIATION SECTION ==================== -->
+    <section class="section appreciation" id="appreciation">
+        <div class="section-bg-pattern"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">✨</span>
+                <h2 class="section-title">How Much You Mean To Me, Nicole</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="letter-card fade-in">
+                <div class="card-glow"></div>
+                <p class="letter-text">
+                    Nicole, I want you to know that you are the most incredible person I have ever met.
+                    Every single day, you make my world brighter just by being in it. Your smile
+                    lights up even my darkest days, and your laughter is the most beautiful sound
+                    I've ever heard.
+                </p>
+            </div>
+
+            <div class="appreciation-grid">
+                <div class="appreciation-card fade-in" style="--delay: 0.1s">
+                    <div class="card-icon">💖</div>
+                    <h3>Your Love</h3>
+                    <p>The way you love is something I've never experienced before, Nicole. It's pure, genuine, and
+                        unconditional. I don't deserve it, but I'm so grateful for it.</p>
+                </div>
+                <div class="appreciation-card fade-in" style="--delay: 0.2s">
+                    <div class="card-icon">🌟</div>
+                    <h3>Your Strength</h3>
+                    <p>Nicole, you are so much stronger than you realize. The way you handle everything with grace and
+                        courage inspires me to be a better person every single day.</p>
+                </div>
+                <div class="appreciation-card fade-in" style="--delay: 0.3s">
+                    <div class="card-icon">🦋</div>
+                    <h3>Your Heart</h3>
+                    <p>You have the most beautiful heart, Nicole. You care so deeply about everyone around you, and that
+                        kindness is something the world needs more of.</p>
+                </div>
+                <div class="appreciation-card fade-in" style="--delay: 0.4s">
+                    <div class="card-icon">🌹</div>
+                    <h3>Your Beauty</h3>
+                    <p>Nicole, you are breathtakingly beautiful — inside and out. Every time I look at you, I fall in
+                        love all over again. You take my breath away.</p>
+                </div>
+            </div>
+
+            <div class="quote-block fade-in">
+                <blockquote>
+                    "Nicole, you are my today and all of my tomorrows."
+                </blockquote>
+                <span class="quote-author">— My heart to yours</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== APOLOGY SECTION ==================== -->
+    <section class="section apology" id="apology">
+        <div class="section-bg-pattern dark"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🥺</span>
+                <h2 class="section-title">I Am Truly Sorry, Nicole</h2>
+                <div class="title-underline gold"></div>
+            </div>
+
+            <div class="apology-letter fade-in">
+                <div class="letter-envelope">
+                    <div class="envelope-flap"></div>
+                </div>
+                <div class="letter-content">
+                    <p class="dear">My Dearest Nicole,</p>
+                    <p>
+                        I know I have hurt you, and there are no words that can fully express how
+                        deeply sorry I am. You deserved so much better than how I treated you.
+                        I was wrong, and I take full responsibility for the pain I caused you.
+                    </p>
+                    <p>
+                        Nicole, you gave me your heart, your trust, and your love — and I didn't
+                        treat those precious gifts the way they deserved to be treated.
+                        I am so sorry for every tear I made you cry, every moment of doubt
+                        I put in your mind, and every time I made you feel like you weren't enough.
+                    </p>
+                    <p>
+                        <strong>Nicole, you are more than enough.</strong> You have always been more than enough.
+                        The problem was never you — it was me. And I am so, so sorry.
+                    </p>
+                    <p>
+                        I don't expect you to forgive me overnight. I know trust takes time to rebuild.
+                        But I want you to know that my apology comes from the deepest, most honest
+                        part of my soul. I am genuinely sorry, Nicole.
+                    </p>
+                    <p class="signature">With all my heart, I'm sorry. 💔</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROMISES SECTION ==================== -->
+    <section class="section promises" id="promises">
+        <div class="section-bg-pattern"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🤝</span>
+                <h2 class="section-title">My Promises To You, Nicole</h2>
+                <div class="title-underline rose"></div>
+            </div>
+
+            <p class="promises-intro fade-in">
+                I am going to change, Nicole. Not because you asked me to, but because you
+                <em>deserve</em> someone who gives you their absolute best. These are
+                my promises to you — from the bottom of my heart:
+            </p>
+
+            <div class="promises-timeline">
+                <div class="timeline-line"></div>
+
+                <div class="promise-item fade-in" style="--delay: 0.1s">
+                    <div class="promise-marker">
+                        <span>1</span>
+                    </div>
+                    <div class="promise-content">
+                        <h3>I Will Be Patient & Understanding</h3>
+                        <p>I promise to listen more, to understand your feelings, and to never dismiss what matters to
+                            you. Your emotions are valid, Nicole — always.</p>
+                    </div>
+                </div>
+
+                <div class="promise-item fade-in" style="--delay: 0.2s">
+                    <div class="promise-marker">
+                        <span>2</span>
+                    </div>
+                    <div class="promise-content">
+                        <h3>I Will Make You My Priority</h3>
+                        <p>Nicole, you will never have to question where you stand with me again. You are my number one
+                            — always and forever. I will show you this through my actions, not just my words.</p>
+                    </div>
+                </div>
+
+                <div class="promise-item fade-in" style="--delay: 0.3s">
+                    <div class="promise-marker">
+                        <span>3</span>
+                    </div>
+                    <div class="promise-content">
+                        <h3>I Will Communicate Better</h3>
+                        <p>No more shutting down or shutting you out. I will talk to you, share my feelings with you,
+                            and work through problems together — as a team, Nicole.</p>
+                    </div>
+                </div>
+
+                <div class="promise-item fade-in" style="--delay: 0.4s">
+                    <div class="promise-marker">
+                        <span>4</span>
+                    </div>
+                    <div class="promise-content">
+                        <h3>I Will Love You Louder</h3>
+                        <p>I will make sure you feel loved every single day, Nicole. Through small gestures, through
+                            attention, through effort. You will never have to wonder if I care.</p>
+                    </div>
+                </div>
+
+                <div class="promise-item fade-in" style="--delay: 0.5s">
+                    <div class="promise-marker">
+                        <span>5</span>
+                    </div>
+                    <div class="promise-content">
+                        <h3>I Will Keep Growing</h3>
+                        <p>I will work on myself — for you Nicole, for us, and for the future we can build together. I
+                            will become the man you deserve, one day at a time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FUTURE SECTION ==================== -->
+    <section class="section future" id="future">
+        <div class="section-bg-pattern"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🌅</span>
+                <h2 class="section-title">Our Future Together, Nicole</h2>
+                <div class="title-underline purple"></div>
+            </div>
+
+            <div class="future-cards">
+                <div class="future-card fade-in" style="--delay: 0.1s">
+                    <div class="future-card-inner">
+                        <div class="future-icon">🌅</div>
+                        <h3>Morning Moments</h3>
+                        <p>I dream of waking up next to you every morning, Nicole, making you coffee, and starting each
+                            day grateful that you're mine.</p>
+                    </div>
+                </div>
+                <div class="future-card fade-in" style="--delay: 0.2s">
+                    <div class="future-card-inner">
+                        <div class="future-icon">🌍</div>
+                        <h3>Adventures Together</h3>
+                        <p>I want to see the world with you by my side, Nicole. Every journey is better when I'm holding
+                            your hand.</p>
+                    </div>
+                </div>
+                <div class="future-card fade-in" style="--delay: 0.3s">
+                    <div class="future-card-inner">
+                        <div class="future-icon">🏠</div>
+                        <h3>Building Our Home</h3>
+                        <p>A place filled with love, laughter, and warmth. A home where you always feel safe, cherished,
+                            and loved, Nicole.</p>
+                    </div>
+                </div>
+                <div class="future-card fade-in" style="--delay: 0.4s">
+                    <div class="future-card-inner">
+                        <div class="future-icon">👴👵</div>
+                        <h3>Growing Old Together</h3>
+                        <p>I want to be the one holding your hand when we're old and grey, Nicole, still looking at you
+                            like I'm seeing you for the very first time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FINAL MESSAGE ==================== -->
+    <section class="section final-message" id="final">
+        <div class="final-overlay"></div>
+        <div class="container">
+            <div class="final-content fade-in">
+                <div class="big-heart">❤️</div>
+                <h2 class="final-title">Nicole, You Are My Everything</h2>
+                <div class="final-letter">
+                    <p>
+                        Nicole, if you've read this far, please know that every single word on this page
+                        was written with tears in my eyes and love in my heart. You are the
+                        most important person in my life, and I will spend every day proving
+                        that to you.
+                    </p>
+                    <p>
+                        I know I'm not perfect. I know I've made mistakes. But Nicole, my love for you
+                        is the one thing I am absolutely certain about. You are my person, my
+                        best friend, my soulmate, and my entire world.
+                    </p>
+                    <p class="final-declaration">
+                        I love you, Nicole. Yesterday. Today. Tomorrow. Forever. 💕
+                    </p>
+                </div>
+                <div class="infinity-symbol">∞</div>
+                <p class="forever-text">Forever & Always, Nicole</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
